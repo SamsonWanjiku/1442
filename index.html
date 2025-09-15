@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1442 Kusini - Your Dream Home Awaits</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Maps will be embedded via iframe for easier setup -->
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>1442 Kusini</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#virtual-tour">Virtual Tour</a></li>
+                <li><a href="#units">Units</a></li>
+                <li><a href="#financing">Financing</a></li>
+                <li><a href="#location">Location</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slideshow">
+            <div class="slide active">
+                <img src="photos/WhatsApp Image 2025-09-12 at 09.46.54.jpeg" alt="1442 Kusini - Property Exterior">
+            </div>
+            <div class="slide">
+                <img src="photos/WhatsApp Image 2025-09-12 at 09.44.57 (1).jpeg" alt="1442 Kusini - Living Area">
+            </div>
+            <div class="slide">
+                <img src="photos/WhatsApp Image 2025-09-12 at 09.45.00.jpeg" alt="1442 Kusini - Modern Kitchen">
+            </div>
+            <div class="slide">
+                <img src="photos/WhatsApp Image 2025-09-12 at 09.46.53 (1).jpeg" alt="1442 Kusini - Bedroom View">
+            </div>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <!-- Slideshow Controls -->
+        <div class="slideshow-controls">
+            <button class="prev-slide" aria-label="Previous slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="next-slide" aria-label="Next slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        
+        <!-- Slideshow Indicators -->
+        <div class="slideshow-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+            <span class="indicator" data-slide="3"></span>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Your Dream Home Awaits</h1>
+            <p class="hero-subtitle">Modern living in the heart of Nairobi at 1442 Kusini</p>
+            <div class="hero-buttons">
+                <a href="#units" class="btn btn-primary">View Units</a>
+                <a href="#financing" class="btn btn-secondary">Financing Options</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- 3D Virtual Tour Section -->
+    <section id="virtual-tour" class="virtual-tour-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Take a 3D Virtual Tour</h2>
+                <p>Explore 1442 Kusini from the comfort of your home</p>
+            </div>
+            <div class="tour-container">
+                <iframe 
+                    width="100%" 
+                    height="600" 
+                    src="https://my.matterport.com/show/?m=gMdQ3W4ZfTD" 
+                    frameborder="0" 
+                    allowfullscreen 
+                    allow="autoplay; fullscreen; web-share; xr-spatial-tracking;">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Financing Section -->
+    <section id="financing" class="financing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Financing Made Easy</h2>
+                <p>Own your dream home with our flexible financing options</p>
+            </div>
+            
+            <div class="financing-grid">
+                <div class="financing-card highlight">
+                    <div class="card-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h3>Up to 105% Financing</h3>
+                    <p>Secure up to 105% financing to purchase one of our units! Through KMRC's partnership with over 20 banks and SACCOs, first-time homeowners can access single-digit, fixed-rate loans.</p>
+                    <div class="cta">
+                        <a href="#contact" class="btn btn-primary">Apply Now</a>
+                    </div>
+                </div>
+
+                <div class="financing-card">
+                    <div class="card-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>KMRC Partnership</h3>
+                    <p>Kenya has approximately 30,000 active mortgages, a figure Kenya Mortgage Refinance Company (KMRC) aims to grow significantly. We've partnered with banks and SACCOs to offer first-time homebuyers affordable mortgage solutions.</p>
+                </div>
+
+                <div class="financing-card">
+                    <div class="card-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Flexible Payment Plan</h3>
+                    <p>We offer a flexible payment plan extending until the end of 2025, with options to pay monthly, bi-monthly, or quarterly—tailored to suit your financial needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Units Section -->
+    <section id="units" class="units">
+        <div class="container">
+            <div class="section-header">
+                <h2>Available Units</h2>
+                <p>Choose from our carefully designed 1 & 2 bedroom apartments</p>
+            </div>
+
+            <div class="units-grid">
+                <div class="unit-card">
+                    <div class="unit-image">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="1 Bedroom Apartment">
+                        <div class="unit-badge">1 Bedroom</div>
+                    </div>
+                    <div class="unit-content">
+                        <h3>1 Bedroom Apartment</h3>
+                        <div class="unit-price">Kes 5.45M</div>
+                        <ul class="unit-features">
+                            <li><i class="fas fa-check"></i> Modern open-plan design</li>
+                            <li><i class="fas fa-check"></i> High-quality finishes</li>
+                            <li><i class="fas fa-check"></i> Balcony with city views</li>
+                            <li><i class="fas fa-check"></i> Parking space included</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Inquire Now</a>
+                    </div>
+                </div>
+
+                <div class="unit-card featured">
+                    <div class="unit-image">
+                        <img src="https://images.unsplash.com/photo-1560448204-603b3fc33ddc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="2 Bedroom Apartment">
+                        <div class="unit-badge">2 Bedroom</div>
+                    </div>
+                    <div class="unit-content">
+                        <h3>2 Bedroom Apartment</h3>
+                        <div class="unit-price">Kes 7.45M</div>
+                        <ul class="unit-features">
+                            <li><i class="fas fa-check"></i> Spacious living areas</li>
+                            <li><i class="fas fa-check"></i> Master bedroom with ensuite</li>
+                            <li><i class="fas fa-check"></i> Large balcony</li>
+                            <li><i class="fas fa-check"></i> Premium finishes</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-details">
+                <div class="detail-card">
+                    <i class="fas fa-building"></i>
+                    <h4>12 Residential Floors</h4>
+                    <p>Modern high-rise living</p>
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-car"></i>
+                    <h4>3 Parking Floors</h4>
+                    <p>Including underground parking</p>
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-tint"></i>
+                    <h4>Water Secure</h4>
+                    <p>Borehole & underground tank</p>
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-calendar-check"></i>
+                    <h4>Completion</h4>
+                    <p>September 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="location-content">
+                <div class="location-text">
+                    <h2>Prime Location</h2>
+                    <p>Enjoy easy access to the CBD, JKIA, and the Southern Bypass, with malls, schools, hospitals, churches, and mosques conveniently located within walking or short driving distance.</p>
+                    
+                    <div class="amenities">
+                        <div class="amenity">
+                            <i class="fas fa-plane"></i>
+                            <span>JKIA Airport</span>
+                        </div>
+                        <div class="amenity">
+                            <i class="fas fa-city"></i>
+                            <span>CBD Access</span>
+                        </div>
+                        <div class="amenity">
+                            <i class="fas fa-road"></i>
+                            <span>Southern Bypass</span>
+                        </div>
+                        <div class="amenity">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Shopping Malls</span>
+                        </div>
+                        <div class="amenity">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Schools</span>
+                        </div>
+                        <div class="amenity">
+                            <i class="fas fa-hospital"></i>
+                            <span>Hospitals</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe 
+                        id="google-map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.7617558032844!2d36.83935297496563!3d-1.3186169986688683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1190bd71dadb%3A0x36a10bbf3f431856!2s1442%20Kusini!5e0!3m2!1sen!2ske!4v1757603452971!5m2!1sen!2ske"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; border-radius: 15px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <div class="map-info">
+                        <h4>1442 Kusini, Sore Rd, Nairobi</h4>
+                        <p>Prime location with easy access to CBD, JKIA, and Southern Bypass</p>
+                        <div class="map-actions">
+                            <a href="https://www.google.com/maps/search/1442+Kusini,+Sore+Rd,+Nairobi,+Kenya" target="_blank" class="btn btn-outline btn-small">
+                                <i class="fas fa-external-link-alt"></i> View on Google Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Property Gallery</h2>
+                <p>Explore our beautifully designed 1 & 2 bedroom apartments</p>
+            </div>
+
+            <!-- 1 Bedroom Gallery -->
+            <div class="gallery-section">
+                <div class="gallery-section-header">
+                    <h3>1 Bedroom Apartments</h3>
+                    <p>Modern, efficient living spaces perfect for individuals or couples</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item large">
+                        <img src="photos/1b/WhatsApp Image 2025-09-12 at 09.44.35.jpeg" alt="1 Bedroom Apartment - Living Area">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photos/1b/WhatsApp Image 2025-09-12 at 09.44.35 (1).jpeg" alt="1 Bedroom Apartment - Kitchen">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photos/1b/WhatsApp Image 2025-09-12 at 09.44.36.jpeg" alt="1 Bedroom Apartment - Bedroom">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photos/1b/WhatsApp Image 2025-09-12 at 09.44.47.jpeg" alt="1 Bedroom Apartment - Bathroom">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photos/1b/WhatsApp Image 2025-09-12 at 09.44.51.jpeg" alt="1 Bedroom Apartment - View">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photos/1b/WhatsApp Image 2025-09-12 at 09.44.52.jpeg" alt="1 Bedroom Apartment - Interior">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2 Bedroom Gallery -->
+            <div class="gallery-section">
+                <div class="gallery-section-header">
+                    <h3>2 Bedroom Apartments</h3>
+                    <p>Spacious, family-friendly units with premium finishes</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item large">
+                        <img src="photos/2b/WhatsApp Image 2025-09-12 at 09.46.53.jpeg" alt="2 Bedroom Apartment - Living Area">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photos/2b/WhatsApp Image 2025-09-12 at 09.46.55.jpeg" alt="2 Bedroom Apartment - Master Bedroom">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photos/2b/WhatsApp Image 2025-09-12 at 09.46.56 (1).jpeg" alt="2 Bedroom Apartment - Second Bedroom">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photos/2b/WhatsApp Image 2025-09-12 at 09.46.57.jpeg" alt="2 Bedroom Apartment - Kitchen">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photos/2b/WhatsApp Image 2025-09-12 at 09.46.58.jpeg" alt="2 Bedroom Apartment - Bathroom">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="photos/2b/WhatsApp Image 2025-09-12 at 09.46.59.jpeg" alt="2 Bedroom Apartment - Balcony">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>Ready to make 1442 Kusini your new home? Contact us today for more information or to schedule a viewing.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+254 745 322 029</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@1442kusini.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>1442 Kusini, Sore Rd, Nairobi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Interested In</option>
+                                <option value="1-bedroom">1 Bedroom Apartment</option>
+                                <option value="2-bedroom">2 Bedroom Apartment</option>
+                                <option value="financing">Financing Information</option>
+                                <option value="viewing">Schedule Viewing</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>1442 Kusini</h3>
+                    <p>Your dream home awaits in the heart of Nairobi. Modern living with flexible financing options.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#units">Units</a></li>
+                        <li><a href="#financing">Financing</a></li>
+                        <li><a href="#location">Location</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>+254 745 322 029</p>
+                    <p>info@1442kusini.com</p>
+                    <p>1442 Kusini, Sore Rd, Nairobi</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 1442 Kusini. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
